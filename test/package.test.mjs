@@ -99,3 +99,11 @@ test('both skills carry the outbound confidentiality rule and synthetic cases re
  assert.ok(cases.some(value=>value.id==='identifying-fact-combination'));
  assert.ok(cases.some(value=>value.id==='returned-party-name'));
 });
+
+
+test('current setup focuses on a fresh installation',async()=>{
+ for(const path of ['README.md','docs/setup.md','plugins/justice-docket/skills/justice-docket-setup/SKILL.md']){
+  const text=await readFile(resolve(root,path),'utf8');
+  assert.doesNotMatch(text,/Existing pilot installations|older connector|retired pilot|or later/);
+ }
+});

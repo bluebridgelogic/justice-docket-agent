@@ -1,6 +1,6 @@
 {
   "name": "justice-docket",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Research expert witnesses, cases, and supporting evidence through read-only Justice Docket tools.",
   "author": { "name": "Justice Docket", "url": "https://nvjusticedocket.com" },
   "homepage": "https://app.nvjusticedocket.com/connect-your-ai",

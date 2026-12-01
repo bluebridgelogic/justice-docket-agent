@@ -1,6 +1,6 @@
 # Releases and compatibility
 
-Package version `0.1.3` targets Justice Docket tool contract `1.0.0` and the five
+Package version `0.1.4` targets Justice Docket tool contract `1.0.0` and the five
 read-only tools named in [compatibility.json](../compatibility.json). Protocol
 version negotiation belongs to the MCP server and client; the package never
 stores an access token or client secret.
@@ -67,3 +67,9 @@ Historical release tags remain available; install this version for the current s
   only assurances in the assistant's final answer.
 - This is assistant guidance, not automatic server-side anonymization; actual
   behavior in each connected assistant remains a real-client verification step.
+
+## 0.1.4 — December 1, 2026
+
+Keep setup focused on a fresh installation. Remove retired-host migration and
+minimum-version instructions from the current guide and setup skill. The current
+service, canonical public guide and confidentiality instructions are unchanged.
