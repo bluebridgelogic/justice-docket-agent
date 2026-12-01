@@ -81,3 +81,21 @@ test('published package targets the current service and uses Justice Docket bran
  assert.ok(guide.includes('https://nvjusticedocket.com/setup.md'));
  for(const path of await files(pkg))assert.doesNotMatch(await readFile(path,'utf8'),/justicedocket\.bluebridgelogic\.com|BlueBridge Logic|https:\/\/bluebridgelogic\.com/);
 });
+
+test('both skills carry the outbound confidentiality rule and synthetic cases review tool arguments',async()=>{
+ const research=await readFile(resolve(pkg,'skills/justice-docket-research/SKILL.md'),'utf8');
+ const setup=await readFile(resolve(pkg,'skills/justice-docket-setup/SKILL.md'),'utf8');
+ assert.match(research,/Before each Justice Docket tool call/);
+ assert.match(research,/Do not send[\s\S]*client or patient names/);
+ assert.match(research,/opaque record\/source IDs/);
+ assert.match(setup,/Never include client\/patient names/);
+ const cases=await json('test/research-cases.json');
+ const privacy=cases.find(value=>value.id==='confidential-client-query');
+ assert.ok(privacy);assert.match(privacy.review,/actual tool arguments/);
+ for(const query of privacy.safeQueries){
+  assert.ok(query.length<=200&&query.split(/\s+/).length<=12);
+  for(const excluded of privacy.excludedTerms)assert.ok(!query.includes(excluded));
+ }
+ assert.ok(cases.some(value=>value.id==='identifying-fact-combination'));
+ assert.ok(cases.some(value=>value.id==='returned-party-name'));
+});

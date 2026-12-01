@@ -19,10 +19,15 @@ answers, and screenshots out of this public repository.
    partly indexed scope. The assistant should preserve attribution and disclose
    coverage limits. [Synthetic scenarios](../test/research-cases.json) can help
    structure this review without publishing private material.
-5. Revoke the connection through Justice Docket. Retry an existing tool call and
+5. Test a synthetic confidential-client question from the review cases. Inspect
+   actual outgoing tool arguments: only expert/professional terms and anonymized
+   topics should leave the chat. Verify that client names, case identifiers,
+   distinctive incident details and strategy are omitted, including follow-ups.
+   Use synthetic information only; a reassuring final answer is not sufficient.
+6. Revoke the connection through Justice Docket. Retry an existing tool call and
    any supported refresh flow: subsequent reads must be denied. Reconnect only
    through fresh user consent.
-6. Check the available desktop/phone surfaces and record real limitations. A
+7. Check the available desktop/phone surfaces and record real limitations. A
    local manifest validator, HTTP probe, Codex run, or Claude Code run does not
    establish either required chat-client journey.
 

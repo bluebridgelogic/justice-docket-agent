@@ -1,6 +1,6 @@
 # Releases and compatibility
 
-Package version `0.1.2` targets Justice Docket tool contract `1.0.0` and the five
+Package version `0.1.3` targets Justice Docket tool contract `1.0.0` and the five
 read-only tools named in [compatibility.json](../compatibility.json). Protocol
 version negotiation belongs to the MCP server and client; the package never
 stores an access token or client secret.
@@ -55,3 +55,15 @@ References checked November 14, 2026:
 
 The GitHub repository address is unchanged so existing setup prompts keep working.
 Historical release tags remain available; install this version for the current service.
+
+## 0.1.3 — December 1, 2026
+
+- Tell the assistant to omit client/patient names, identifying case details,
+  confidential text and strategy from outgoing requests; query expert names,
+  public professional details and broad, anonymized topics instead.
+- Use returned opaque IDs for follow-up reads and avoid combinations of facts
+  that could identify a matter. Include concrete safe-query examples.
+- Add synthetic review scenarios that inspect actual outgoing arguments, not
+  only assurances in the assistant's final answer.
+- This is assistant guidance, not automatic server-side anonymization; actual
+  behavior in each connected assistant remains a real-client verification step.

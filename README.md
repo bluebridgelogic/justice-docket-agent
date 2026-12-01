@@ -8,13 +8,16 @@ Signed-in Justice Docket users can copy the setup prompt from
 [Connect your AI](https://app.nvjusticedocket.com/connect-your-ai).
 Assistants follow the public [agent setup instructions](https://nvjusticedocket.com/setup.md).
 
-Package **0.1.2** uses the current Justice Docket service at
+Package **0.1.3** uses the current Justice Docket service at
 `https://app.nvjusticedocket.com/mcp`. Existing pilot installations need the
 [connection update steps](https://nvjusticedocket.com/setup.md#updating-an-existing-installation).
 
 The two-sentence setup prompt is:
 
 > Connect this assistant to Justice Docket so I can research expert witnesses, cases, and supporting documents. Read https://nvjusticedocket.com/setup.md and guide me through installing Justice Docket for this app.
+
+Research instructions keep client names and identifying case information out of
+outgoing tool requests, using expert names and anonymized topics instead.
 
 ## Package
 

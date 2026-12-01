@@ -16,3 +16,10 @@ Guide the user through the client's supported install, sign-in, and consent flow
 After installation, follow any required new-chat/session step. Verify that `search_records` is available and offer a small user-approved read. Report skill availability, connection authorization, successful retrieval, and any missing client verification separately. A successful protocol check is not a completed real-client investigation.
 
 Explain how to find the connection in Justice Docket and revoke its access. Previously disclosed material may remain in the external conversation after revocation. Resume research with the user's question only when the connection is active.
+
+Before the first retrieval check, apply the research skill's confidentiality rule:
+send only expert names, public professional details and broad, anonymized issues.
+Never include client/patient names, identifying case details or confidential
+strategy in tool arguments. Use returned opaque IDs for follow-up reads. Keep
+this setup explanation brief; do not invent firm-specific disclosure rules or
+promise automatic anonymization by the service.
