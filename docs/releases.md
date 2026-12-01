@@ -1,6 +1,6 @@
 # Releases and compatibility
 
-Package version `0.1.1` targets Justice Docket tool contract `1.0.0` and the five
+Package version `0.1.2` targets Justice Docket tool contract `1.0.0` and the five
 read-only tools named in [compatibility.json](../compatibility.json). Protocol
 version negotiation belongs to the MCP server and client; the package never
 stores an access token or client secret.
@@ -41,3 +41,17 @@ References checked November 14, 2026:
 [portable MCP schema](https://agent-plugins.org/schemas/1.0.0/mcp.schema.json),
 [OpenAI plugin packaging](https://developers.openai.com/plugins/build/plugins),
 [Claude manifest reference](https://code.claude.com/docs/en/plugins-reference).
+
+## 0.1.2 — December 1, 2026
+
+- Host the canonical setup guide at `https://nvjusticedocket.com/setup.md`; retain
+  this repository’s setup file as a handoff for existing prompts.
+- Move both connector manifests, setup links and compatibility metadata to
+  `https://app.nvjusticedocket.com`.
+- Present the package and marketplace as Justice Docket.
+- Document Claude Team owner setup with automatic OAuth registration, the
+  versioned Claude plugin upload, and replacement of retired pilot connections.
+- Keep the five-tool contract at `1.0.0`; real-client verification remains separate.
+
+The GitHub repository address is unchanged so existing setup prompts keep working.
+Historical release tags remain available; install this version for the current service.

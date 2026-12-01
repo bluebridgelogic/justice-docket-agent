@@ -1,7 +1,7 @@
 {
-  "packageVersion": "0.1.1",
+  "packageVersion": "0.1.2",
   "toolContractVersion": "1.0.0",
-  "mcpEndpoint": "https://justicedocket.bluebridgelogic.com/mcp",
+  "mcpEndpoint": "https://app.nvjusticedocket.com/mcp",
   "tools": ["search_records", "get_record", "get_related_records", "search_passages", "read_source"],
   "verification": {
     "packageChecks": "run npm run check and npm run build",

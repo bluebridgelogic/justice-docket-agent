@@ -67,3 +67,17 @@ test('release archives are deterministic runtime-only packages with identical sh
  assert.ok(archives.find(a=>a.archive.includes('-claude-')).files.includes('.claude-plugin/plugin.json'));
  assert.ok(archives.find(a=>a.archive.includes('-portable-')).files.includes('plugin.json'));
 });
+
+test('published package targets the current service and uses Justice Docket branding',async()=>{
+ const compat=await json('compatibility.json');
+ assert.equal(compat.mcpEndpoint,'https://app.nvjusticedocket.com/mcp');
+ for(const path of ['plugins/justice-docket/plugin.json','plugins/justice-docket/.claude-plugin/plugin.json']){
+  const manifest=await json(path);
+  assert.equal(manifest.author.name,'Justice Docket');
+  assert.equal(manifest.homepage,'https://app.nvjusticedocket.com/connect-your-ai');
+ }
+ const marketplace=await json('.claude-plugin/marketplace.json');assert.equal(marketplace.owner.name,'Justice Docket');
+ const guide=await readFile(resolve(root,'docs/setup.md'),'utf8');
+ assert.ok(guide.includes('https://nvjusticedocket.com/setup.md'));
+ for(const path of await files(pkg))assert.doesNotMatch(await readFile(path,'utf8'),/justicedocket\.bluebridgelogic\.com|BlueBridge Logic|https:\/\/bluebridgelogic\.com/);
+});

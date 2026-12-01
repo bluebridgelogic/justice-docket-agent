@@ -3,7 +3,7 @@
   "mcpServers": {
     "justice-docket": {
       "type": "streamable-http",
-      "url": "https://justicedocket.bluebridgelogic.com/mcp"
+      "url": "https://app.nvjusticedocket.com/mcp"
     }
   }
 }

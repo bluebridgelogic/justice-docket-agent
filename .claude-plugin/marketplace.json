@@ -1,7 +1,7 @@
 {
   "name": "justice-docket",
   "description": "Source-backed expert-witness research through Justice Docket.",
-  "owner": { "name": "BlueBridge Logic" },
+  "owner": { "name": "Justice Docket" },
   "plugins": [
     {
       "name": "justice-docket",

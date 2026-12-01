@@ -1,9 +1,9 @@
 {
   "name": "justice-docket",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Research expert witnesses, cases, and supporting evidence through read-only Justice Docket tools.",
-  "author": { "name": "BlueBridge Logic", "url": "https://bluebridgelogic.com" },
-  "homepage": "https://justicedocket.bluebridgelogic.com/connect-your-ai",
+  "author": { "name": "Justice Docket", "url": "https://nvjusticedocket.com" },
+  "homepage": "https://app.nvjusticedocket.com/connect-your-ai",
   "repository": "https://github.com/bluebridgelogic/justice-docket-agent",
   "keywords": ["expert-witness", "research", "evidence"],
   "skills": "./skills/",
